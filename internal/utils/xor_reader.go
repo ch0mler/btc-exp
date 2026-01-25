@@ -43,7 +43,7 @@ func (xr *XORReader) Read(p []byte) (int, error) {
 // https://learnmeabitcoin.com/technical/block/blkdat/#xor
 // blocks are now stored as XOR-encrypted files on disk rather than plaintext
 // but the key is stored in a local xor.dat file to make decryption easy
-func DetermineXorFromBlockFile(path string) []byte {
+func DetermineXorFromPath(path string) []byte {
 	var xorKey []byte
 
 	blockDir := filepath.Dir(path)

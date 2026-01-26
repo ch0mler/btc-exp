@@ -17,7 +17,6 @@ import (
 var xorKey []byte
 
 func readBlkFile(file *os.File) {
-
 	// Wrap the file with the XORReader
 	fmt.Printf("Reading blocks from %s\n", file.Name())
 	xorReader := utils.NewXORReader(file, xorKey)
